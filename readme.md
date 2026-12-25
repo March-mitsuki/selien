@@ -1,3 +1,6 @@
+⚠️ This project is still in its VERY, VERY early stages.
+⚠️ Expect the API to change frequently and lots of breaking changes with each release.
+
 # selien, a ssot interface specification
 
 [简体中文](./docs/translation/readme/zh.md)
